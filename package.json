@@ -1,0 +1,17 @@
+{
+  "name": "calo-cli",
+  "version": "0.1.0",
+  "description": "Unofficial CLI scaffold for Calo mobile APIs",
+  "type": "module",
+  "bin": {
+    "calo": "./bin/calo.js"
+  },
+  "scripts": {
+    "start": "node ./bin/calo.js",
+    "lint": "node ./bin/calo.js --help"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
